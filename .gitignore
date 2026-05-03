@@ -1,0 +1,21 @@
+# Compiled files
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
+# Eclipse / VS Code
+.settings/
+.project
+.classpath
+.vscode/
+
+# Build folders
+bin/
+out/
+
+# MySQL connector (optional)
+lib/*.jar
